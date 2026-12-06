@@ -1,0 +1,62 @@
+:root {
+  /* Exact Whdan palette tokens */
+  --wh-cream: #faf7f3;
+  --wh-cream-90: rgba(250, 247, 243, 0.9);
+  --wh-cream-80: rgba(250, 247, 243, 0.8);
+  --wh-cream-50: rgba(250, 247, 243, 0.5);
+  --wh-cream-30: rgba(250, 247, 243, 0.3);
+  --wh-cream-12: rgba(250, 247, 243, 0.12);
+
+  --wh-dark: #111111;
+  --wh-obsidian: #0d0d0f;
+  --wh-dark-80: rgba(17, 17, 17, 0.82);
+  --wh-dark-50: rgba(17, 17, 17, 0.52);
+  --wh-dark-12: rgba(17, 17, 17, 0.12);
+  --wh-dark-06: rgba(17, 17, 17, 0.06);
+
+  --wh-accent: #eb4d6d;
+  --wh-accent-hover: #d93b5c;
+  --wh-accent-soft: rgba(235, 77, 109, 0.12);
+
+  /* Typography matching Whdan (Archivo display + clean sans + tabular mono) */
+  --wh-font-display: 'Archivo', system-ui, -apple-system, sans-serif;
+  --wh-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --wh-font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+  --wh-ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: var(--wh-cream);
+  color: var(--wh-dark);
+  font-family: var(--wh-font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--wh-cream);
+  color: var(--wh-dark);
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: var(--wh-font-display);
+}
+
+.font-body {
+  font-family: var(--wh-font-body);
+}
+
+.font-mono-tabular {
+  font-family: var(--wh-font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

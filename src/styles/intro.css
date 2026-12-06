@@ -1,0 +1,66 @@
+.intro-screen {
+  position: relative;
+  min-height: 100dvh;
+  background-color: var(--wh-cream);
+  color: var(--wh-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+}
+
+.intro-portrait-frame {
+  position: relative;
+  border: 1px solid var(--wh-dark-12);
+  background-color: #e9e4dc;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 18px 40px rgba(17, 17, 17, 0.1);
+}
+
+.intro-portrait-scrim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    to top,
+    rgba(17, 17, 17, 0.72) 0%,
+    rgba(17, 17, 17, 0.08) 40%,
+    transparent 100%
+  );
+}
+
+.wavy-slider-shell {
+  position: relative;
+  user-select: none;
+  touch-action: none;
+  background-color: rgba(255, 255, 255, 0.56);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid var(--wh-dark-12);
+}
+
+.wavy-handle-btn {
+  cursor: grab;
+  transition:
+    transform 160ms var(--wh-ease),
+    box-shadow 160ms var(--wh-ease),
+    background-color 160ms var(--wh-ease);
+}
+
+.wavy-handle-btn:active,
+.wavy-handle-btn.is-dragging {
+  cursor: grabbing;
+  transform: scale(1.1);
+}
+
+.wavy-handle-btn:focus-visible {
+  outline: 2px solid var(--wh-accent);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .wavy-handle-btn {
+    transition: none;
+  }
+}
